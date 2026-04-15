@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+@theme {
+  --color-customBg: #f8fafc;
+  --color-customPrimary: #4f46e5;
+}
+
+@layer base {
+  body {
+    @apply bg-customBg text-gray-800 antialiased font-sans;
+  }
+}
